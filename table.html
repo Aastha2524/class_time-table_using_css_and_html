@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time Table</title>
+
+    <style>
+    body{
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 20px;
+        line-height: 1.4;
+        margin: 0;
+    }
+
+    table{
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th,td{
+        border: 5px solid;
+        text-align: center;
+        padding: 20px;
+    }
+    
+    th{
+        background-color:burlywood;
+    }
+    
+    .lab-hour{
+        background-color: beige;
+    }
+    
+    .elective-hour{
+        background-color: cornflowerblue;
+    }
+
+    .lunch{
+        background-color: rgb(249, 210, 193);
+    }
+
+    .odd-row{
+        background-color: rgb(166, 172, 248);
+    }
+    h1{
+        background-color: cornflowerblue;
+        text-align: center;
+    }
+    h2{
+        text-align: center;
+    }
+    
+    </style>
+</head>
+<body>
+    <h1>Department Of Computer Science And Engineering</h1>
+    <h2>5th Sem Class 'A' Section Time Table</h2>
+    <table>
+        <thead>
+            <tr>
+             <th colspan="7">
+                Class Time Table
+             </th>
+            </tr>
+        </thead>
+
+        <tr>
+            <th>Time</th>
+            <th>Monday</th>
+            <th>Tuesday</th>
+            <th>Wednesday</th>
+            <th>Thursday</th>
+            <th>Friday</th>
+            <th>Saturday</th>
+       
+        </tr>
+
+        <tr class="odd-row">
+            <td >9:00-10:00</td>
+            <td>Software Engineering</td>
+            <td>DBMS</td>
+            <td>CN</td>
+            <td>TOC</td>
+            <td>RM</td>
+            <td rowspan="6">No classes</td>
+        </tr>
+
+        <tr>
+            <td>10:00-11:00</td>
+            <td>RM</td>
+            <td>Web Technology</td>
+            <td>CN</td>
+            <td>TOC</td>
+            <td class="elective-hour">Yoga</td>
+           
+        </tr>
+
+        <tr class="odd-row">
+            <td>11:00-12:00</td>
+            <td class="lab-hour"colspan="2">Web Technology Lab</td>
+            <td class="lab-hour"colspan="2">Computer Network Lab</td>
+            <td class="lab-hour">Unix OS Lab</td>
+           
+            
+        </tr>
+
+
+        <tr class="lunch">
+            <td>12:00-1:00</td>
+            <td colspan="5">lunch-break</td>
+           
+            
+        </tr>
+
+
+        <tr class="odd-row">
+            <td>1:00-2:00</td>
+            <td>Literature</td>
+            <td>Maths</td>
+            <td>Communication English</td>
+            <td>TOC</td>
+            <td>Web Technology</td>
+           
+           
+        </tr>
+
+
+        <tr>
+            <td>2:00-3:00</td>
+            <td class= "elective-hour">Music</td>
+            <td class="elective-hour">Drama</td>
+            <td class="lab-hour"colspan="3">Web Technology Lab</td>
+            
+        </tr>
+
+        <tfoot>
+            <tr>
+                <th colspan="7">*Lab hours are highlighted in pink,Elective hours in light green.</th>
+            </tr>
+        </tfoot>
+    </table>
+    
+</body>
+</html>
